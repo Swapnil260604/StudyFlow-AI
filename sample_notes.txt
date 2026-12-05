@@ -1,0 +1,11 @@
+Introduction to Machine Learning
+
+Machine learning studies algorithms that learn patterns from data. The main types are supervised learning, unsupervised learning, and reinforcement learning.
+
+Linear regression predicts a continuous value. Logistic regression predicts a probability for a binary classification problem. The training process minimizes a loss function using gradient descent.
+
+Model evaluation uses metrics such as accuracy, precision, recall, F1 score, and mean squared error. The bias-variance tradeoff affects underfitting and overfitting.
+
+Assignment 1 is due on Friday.
+Midterm exam is on 20 December.
+Submit the project report before 15 December.
